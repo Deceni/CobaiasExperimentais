@@ -4,6 +4,7 @@
     --cor-terciaria: rgba(15, 13, 13, 0.822); 
     --cor-letras: rgb(198, 198, 175); 
     --cor-hover: rgba(168, 112, 8, 0.834);
+    --cor-hover2: rgb(174, 174, 157);
 }
 
 *{
@@ -12,6 +13,23 @@
     box-sizing: border-box;
 }
 
+.boas-vindas{
+    color: var(--cor-letras);
+    font-family: "roboto", sans-serif;
+    font-size: x-large;
+    text-align: center;
+    p{
+        color: var(--cor-letras);
+        font-size: large;
+        font-family: "Google Sans", sans-serif;
+    }
+}
+
+.icone{
+    display: flex;
+    height: 20px;
+    width: 20px;
+}
 body{
     background-color: var(--cor-secundaria);
 }
@@ -30,6 +48,11 @@ h2{
     height: 60px;
     padding: 10px;
     padding-inline: 100px;
+}
+.logo{
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
 }
 
  .navegacao{
@@ -57,10 +80,13 @@ h2{
 .site-actions button{
     background-color: var(--cor-secundaria);
     border-radius: 4px;
-    color: var(--cor-letras);
+    background-color: var(--cor-letras);
     border: solid 2px white;
     height: 25px;
-    width: auto;
+    width: 60px;
+}
+.site-actions button:hover{
+    background-color: var(--cor-hover2);
 }
 
 .grade-ofertas{
@@ -73,6 +99,7 @@ h2{
     margin: 20px;
     padding-block: 20px;
     color: var(--cor-letras);
+    box-sizing: border-box;
 }
 
 .imagem-produto{
@@ -81,7 +108,10 @@ h2{
     border: solid var(--cor-primaria);
     border-radius: 8px;
 }
-
+.imagem-produto:hover{
+    display: flex;
+    transition: 1.2;
+}
 .badge-desconto{
     background-color: rgb(130, 13, 13);
     border-radius: 4px;
@@ -96,6 +126,8 @@ h2{
     height: 45px;
     width: 120px;
     border-radius: 8px;
+    border: transparent;
+    margin-left: 25%;
 }
 
 .botoes:hover{
@@ -120,9 +152,10 @@ h2{
     background-color: rgb(27, 27, 111);
     color: var(--cor-letras);
     border-radius: 6px;
-    box-sizing: border-box;
-    height: 25px;
-    width: 60px;
+    display: flex;
+    height: 30px;
+    width: 75px;
+    align-items: center;
 }
 
 .site-novidades{
@@ -132,4 +165,57 @@ h2{
     margin: 20px;
     padding-inline: 160px;
     padding-block: 20px;
+}
+
+.grade-novidades{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    span{
+        display: flex;
+        justify-content: center;
+    }
+    ins{
+        color: rgb(167, 25, 25);
+    }
+    button{
+        background-color: var(--cor-secundaria);
+        color: var(--cor-letras);
+        border:transparent;
+    }
+    img{
+        border: solid 5px var(--cor-secundaria);
+    }
+    button{
+        margin-left: 25%;
+    }
+}
+
+.suportes{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: 160px;
+    background-color: var(--cor-secundaria);
+    height: 180px;
+    .itens-suporte{
+        display: flex;
+        justify-content: center;
+        gap: 10px; 
+        a{
+            color: var(--cor-letras);
+            text-decoration: none;
+        }
+    }
+}
+
+.titulo-entrada{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    .icone{
+        height: 30px;
+        width: 30px;
+    }
 }
