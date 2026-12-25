@@ -7,26 +7,79 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="StyleIndex.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styleAndre.css">
 </head>
 <body>
-    <header class="cabecalho">
-        <a href="/" aria-label="Página inicial">
-            <img src="https://cdn-icons-png.flaticon.com/128/68/68352.png" alt="Logo" class="icones">
-        </a>
-        <button type="button" class="botoes">
-            <span>Início</span>
-        </button>
-        <button type="button" class="botoes">
-            <span>Produtos</span>
-        </button>
-        <button type="button" class="botoes">
-            <img src="https://cdn-icons-png.flaticon.com/128/8385/8385873.png" alt="" class="icones">      
-        </button>
-        <button type="button" class="botoes">
-            <img src="https://cdn-icons-png.flaticon.com/128/889/889741.png" alt="" class="icones">
-        </button>
-    </header>
-    <h1> Loja do Mestre André</h1>
+   <header class="site-header">
+        <div class="navegacao">
+            <span class="logo">Loja do Mestre André</span>
+            <nav class="site-menu">
+                <a href="#produtos" class="itens">Produtos</a>
+                <a href="#Colecoes" class="itens">Coleções</a>
+                <a href="#Loja" class="itens">Loja</a>
+                <a href="#seminovos" class="itens">Seminovos</a>
+                <a href="#ferramentas" class="itens">Ferramentas</a>
+            </nav>
+            <div class="site-actions">
+                <button type="button" class="interativo">Carrinho</button>
+                <button type="button" class="interativo">Conta</button>
+            </div>
+        </div>
+   </header>
+   <section class="ofertas">
+        <header class="site-ofertas">
+            <h2>Confira nosssas ofertas por tempo limitado!</h2>
+        </header>
+        <div class="grade-ofertas">
+            <article class="site-produtos">
+                <span class="badge-desconto">-15%</span>
+                <figure>
+                    <img src="https://images.pexels.com/photos/28653605/pexels-photo-28653605/free-photo-of-saxofone-elegante-em-suporte-com-pouca-luz.jpeg" alt="Saxofone" class="imagem-produto">
+                </figure>
+                <span class="identificacao-produto">Saxofone Profissional - Dourado</span>
+                <del class="preco-antes">Antes: R$10.000,00</del>
+                <ins class="preco-agora">Agora: R$8.500,00</ins>
+                <button type="button" class="botoes">Ver Oferta</button>
+            </article>
+            <article class="site-produtos">
+                <span class="badge-desconto">-10%</span>
+                <figure>
+                    <img src="https://media.istockphoto.com/id/149390569/pt/foto/clarinete-em-fundo-preto.jpg?s=170667a&w=0&k=20&c=t59X76WToRifG3Euaf75X0yUmZoGDzSNTUS5HX8Nj8Q=" alt="Clarinete" class="imagem-produto">
+                </figure>
+                <span class="classificacao-produto">Clarinete Yamaha Semi-profissional</span>
+                <del class="preco-antes">Antes: R$5.500,00</del>
+                <ins class="preco-agora">Agora: R$5.050,00</ins>
+                <button type="button"  class="botoes">Ver Oferta</button>
+            </article>
+            <article class="site-produtos">
+                <span class="badge-desconto">-8%</span>
+                <figure>
+                    <img src="https://casadosviolinos.com.br/cdn/shop/files/SplendoreFrenteQuadrado.jpg?v=1762991872" alt="Violino" class="imagem-produto">
+                </figure>
+                <span class="classificao-produtos"> Violino 4/4 Semi-profissional</span>
+                <del class="preco-antes">Antes: R$3.550,00</del>
+                <ins class="preco-agora">Agora: R$3.270,00</ins>
+                <button type= "button" class="botoes">Ver Oferta</button>
+            </article>
+        </div>
+   </section>
+   <hr>
+   <br><br>
+   <h2>Acompanhe nossas novidades também!</h2>
+   <section class="site-novidades">
+        
+        <div class="grade-novidades">
+            <span class="novidade">Novidade</span>
+            <figure>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtzKIVqYeOpQgSKLYWjxNYaTOagkdjI89htVLaYAc_KsnVWYOKNsxX3VE&s=10" alt="Palheta" class="imagem-produto">
+            </figure>
+            <span class="identificacao-produto">Cx. Palhetas Sax alto- Vandoren</span>
+            <ins>R$ 349,99</ins>
+            <button type="button" class="botoes">Comprar</button>
+        </div>
+   </section>
 </body>
 </html>
