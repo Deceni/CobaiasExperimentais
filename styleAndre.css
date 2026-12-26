@@ -1,11 +1,24 @@
-:root{
-    --cor-primaria: rgb(168, 112, 8);
-    --cor-secundaria: rgba(27, 24, 24, 0.822);
-    --cor-terciaria: rgba(15, 13, 13, 0.822); 
-    --cor-letras: rgb(198, 198, 175); 
-    --cor-hover: rgba(168, 112, 8, 0.834);
-    --cor-hover2: rgb(174, 174, 157);
+:root {
+    /* Cores principais */
+    --cor-primaria: #17252A;
+    --cor-secundaria: #263C40;
+
+    /* Cores de destaque */
+    --cor-destaque: #C49A45;
+    --cor-hover: #755a25;
+
+    /* Cores de fundo */
+    --cor-fundo: #F4F0E8;
+    --cor-cartao: #333e21b4;
+
+    /* Cores de texto */
+    --cor-texto: #292929;
+    --cor-texto-claro: #F4F0E8;
+
+    /* Cores auxiliares */
+    --cor-desconto: #ae382d;
 }
+
 
 *{
     margin: 0;
@@ -14,12 +27,17 @@
 }
 
 .boas-vindas{
-    color: var(--cor-letras);
+    color: var(--cor-texto-claro);
     font-family: "roboto", sans-serif;
     font-size: x-large;
     text-align: center;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcJ4mghuU9lV9ucwVGTaF6TCXfZsS_UGlm8-XW7qwJig&s=10);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 400px;
     p{
-        color: var(--cor-letras);
+        color: var(--cor-texto-claro);
         font-size: large;
         font-family: "Google Sans", sans-serif;
     }
@@ -31,18 +49,35 @@
     width: 20px;
 }
 body{
+    background-color: var(--cor-fundo);
+}
+
+.apresentacao{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
     background-color: var(--cor-secundaria);
+    color: var(--cor-texto-claro);
+    padding: 20px;
+    gap: 8px;
+    .propaganda{
+        color: var(--cor-texto-claro);
+    }
+    button{
+        margin-right: 25%;
+    }
 }
 
 h2{
     text-align: center;
-    color: var(--cor-letras);
+    color: var(--cor-texto);
     font-family: 'Google Sans', sans-serif;
 }
 
 .site-header{
     position: sticky;
-    background-color: var(--cor-primaria);
+    background-color: var(--cor-secundaria);
     top: 0;
     z-index: 100;
     height: 60px;
@@ -64,7 +99,7 @@ h2{
 
  .logo{
     font-family: 'Google Sans', sans-serif;
-    color: var(--cor-letras);
+    color: var(--cor-destaque);
     font-size: 20px;
  }
 .site-menu{
@@ -73,47 +108,54 @@ h2{
 }
 .itens{
     text-decoration: none;
-    color: var(--cor-letras);
+    color: var(--cor-texto-claro);
     font-size: large;
 }
 
-.site-actions button{
-    background-color: var(--cor-secundaria);
+.itens:hover{
+    background-color: rgb(103, 103, 103);
     border-radius: 4px;
-    background-color: var(--cor-letras);
-    border: solid 2px white;
-    height: 25px;
-    width: 60px;
 }
-.site-actions button:hover{
-    background-color: var(--cor-hover2);
-}
+
+.site-actions{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    .itens{
+        color: #C49A45;
+    }
+} 
 
 .grade-ofertas{
     grid-template-columns: repeat(3, 1fr);
     display: flex;
     justify-content: space-between;
     padding-inline: 160px;
-    background-color: var(--cor-terciaria);
+    background-color: var(--cor-cartao);
     border-radius: 10px;
     margin: 20px;
     padding-block: 20px;
-    color: var(--cor-letras);
+    color: var(--cor-texto);
     box-sizing: border-box;
+    .site-produtos{
+        background-color: var(--cor-cartao);
+        padding: 5px;
+    }
 }
 
 .imagem-produto{
     height: 260px;
     width: 260px;
-    border: solid var(--cor-primaria);
     border-radius: 8px;
 }
 .imagem-produto:hover{
     display: flex;
-    transition: 1.2;
+    transform: scale(1.1)
 }
 .badge-desconto{
-    background-color: rgb(130, 13, 13);
+    background-color: var(--cor-desconto);
+    color: var(--cor-fundo);
     border-radius: 4px;
     display: flex;
     width: 40px;
@@ -121,8 +163,8 @@ h2{
 }
 
 .botoes{
-    background-color: var(--cor-primaria);
-    color: var(--cor-letras);
+    background-color: var(--cor-destaque);
+    color: var(--cor-texto);
     height: 45px;
     width: 120px;
     border-radius: 8px;
@@ -132,13 +174,17 @@ h2{
 
 .botoes:hover{
     background-color: var(--cor-hover);
-    size-adjust: -4px;
+    transform: scale(0.95);
+    transition: scale(0.2);
 }
 
 .site-produtos{
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    padding: 5px;
+    background-color: var(--cor-primaria);
+    border-radius: 8px;
     gap: 12px;
     del, ins{
         display: flex;
@@ -149,8 +195,8 @@ h2{
 }
 
 .novidade{
-    background-color: rgb(27, 27, 111);
-    color: var(--cor-letras);
+    background-color: rgb(27, 27, 101);
+    color: var(--cor-texto-claro);
     border-radius: 6px;
     display: flex;
     height: 30px;
@@ -159,13 +205,19 @@ h2{
 }
 
 .site-novidades{
-    background-color: var(--cor-hover);
-    border: solid 5px var(--cor-terciaria);
+    background-color: var(--cor-secundaria);
     border-radius: 8px;
     margin: 20px;
     padding-inline: 160px;
     padding-block: 20px;
 }
+ins{
+    color: var(--cor-texto-claro);
+    text-decoration: none;
+    background-color: #17252A;
+    border-top-left-radius: 7px;
+    border-bottom-right-radius: 10px;
+ }
 
 .grade-novidades{
     display: flex;
@@ -174,17 +226,15 @@ h2{
     span{
         display: flex;
         justify-content: center;
-    }
-    ins{
-        color: rgb(167, 25, 25);
+        color: var(--cor-texto-claro);
     }
     button{
-        background-color: var(--cor-secundaria);
-        color: var(--cor-letras);
+        background-color: var(--cor-destaque);
+        color: var(--cor-texto);
         border:transparent;
     }
     img{
-        border: solid 5px var(--cor-secundaria);
+        border: solid 5px var(--cor-destaque);
     }
     button{
         margin-left: 25%;
@@ -195,15 +245,15 @@ h2{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-inline: 160px;
-    background-color: var(--cor-secundaria);
-    height: 180px;
+    padding-inline: 70px;
+    background-color: var(--cor-primaria);
+    height: 70px;
     .itens-suporte{
         display: flex;
         justify-content: center;
         gap: 10px; 
         a{
-            color: var(--cor-letras);
+            color: var(--cor-texto-claro);
             text-decoration: none;
         }
     }
@@ -218,4 +268,8 @@ h2{
         height: 30px;
         width: 30px;
     }
+}
+
+.identificacao-produto{
+    color: var(--cor-texto-claro)
 }
