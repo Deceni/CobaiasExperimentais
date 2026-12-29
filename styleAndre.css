@@ -501,4 +501,44 @@ ins{
         gap: 4px;
         padding: 12px;
     }
+    .cadastro{
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+    }
 }
+
+.cadastro{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+    .corpo-formulario{
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+    }
+    .checkbox{
+        font-family: "roboto", sans-serif;
+    }    
+}
+
+.cadastro .checkbox input[type="submit"] {
+    display: block;
+    margin: 12px auto 0;
+}
+
+ .caixas-formulario{
+        background-color: var(--cor-secundaria);
+        color: var(--cor-texto-claro);
+        border: solid 2px var(--cor-destaque);
+        border-radius: 8px;
+        height: 40px;
+        width: 360px;
+        margin: 10px;
+        display: flex;
+        justify-content: center;
+        padding: 20px;
+    }

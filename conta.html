@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="shortcut icon" href="https://cdn-icons-png.flaticon.com/128/710/710891.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styleAndre.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="navegacao">
+            <div class="logo">
+                <span class="logo">Loja do Mestre André</span>
+                <figure>
+                    <img src="https://cdn-icons-png.flaticon.com/128/710/710891.png" alt="logo" class="icone">
+                </figure>     
+            </div>
+        
+            <nav class="site-menu">
+                <a href="#produtos" class="itens">Produtos</a>
+                <a href="#Colecoes" class="itens">Coleções</a>
+                <a href="#Loja" class="itens">Loja</a>
+                <a href="#seminovos" class="itens">Seminovos</a>
+                <a href="#ferramentas" class="itens">Ferramentas</a>
+            </nav>
+            <div class="site-actions">
+                <a href="#carrinho" class="interativo">
+                    <img src="https://cdn-icons-png.flaticon.com/128/4202/4202388.png" alt="carrinho" class="icone interativo">
+                </a>
+                <a href="conta.html" class="itens">Login</a>
+            </div>
+        </div>
+    </header>
+   
+    <form action="" method="get" class="cadastro"> 
+    <button type="button" class="botoes"><a href="index.html">Voltar Página</a></button>
+        <h2>Cadastre-se</h2>
+        <div class="corpo-formulario">
+             <input type="text" name="primeiroNome" id="primeiroNome" placeholder="Nome" class="caixas-formulario">
+            <br>
+            <input type="text" name="sobrenome" id="sobrenome" placeholder="Sobrenome" class="caixas-formulario">
+            <br>
+            <input type="email" name="email" id="email" placeholder="exemplo@gmail.com" class="caixas-formulario">
+            <br>
+            <input type="tel" name="telefone" id="telefone" placeholder="(00)0.0000-0000" class="caixas-formulario">
+            <br>
+        </div>
+        <div class="checkbox">
+            <input type="checkbox" name="checkbox1" id="checkbox1" required>
+            <label for="checkbox1">Aceito todas as diretrizes do site, visando a proteção das informações</label>
+            <br>
+            <input type="checkbox" name="checkbox2" id="checkbox2">
+            <label for="checkbox2">Aceito receber e-mails promocionais, e novidades da loja!</label>
+            <br>
+            <input type="submit" value="Cadastrar" class="botoes">
+        </div>
+        <br>
+        
+    </form>
+</body>
+</html>
